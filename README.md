@@ -1,6 +1,6 @@
 # Sui Smart Contracts
 
-A comprehensive collection of production-ready smart contracts for the Sui blockchain, developed by Kuna Labs. This repository contains three main modules: an Automated Market Maker (AMM), a yield aggregator (Kai Finance), and a token distribution protocol.
+This repository contains three main modules: an Automated Market Maker (AMM), a yield aggregator (Kai Finance), and a token distribution protocol.
 
 ## 📋 Table of Contents
 
